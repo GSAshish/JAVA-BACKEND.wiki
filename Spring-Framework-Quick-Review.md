@@ -1,5 +1,3 @@
-Welcome to the JAVA-BACKEND wiki!
-
 
 ### **Spring Framework Important topics**
 ![image](https://github.com/GSAshish/JAVA-BACKEND/assets/99504650/45c571db-3456-43b2-a1ed-746314301649)
