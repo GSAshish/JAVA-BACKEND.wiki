@@ -13,7 +13,7 @@ Connection conn = DriverManager.getConnection('jdbc:mysql://localhost/test', 'us
 Statement stmt = conn.createStatement();
 ResultSet rs = stmt.executeQuery('SELECT * FROM table');
 ```
-# Executing Queries and Retrieving Results
+## Executing Queries and Retrieving Results
 
 ```java
 // Execute query
@@ -32,7 +32,7 @@ The main advantage of using JDBC is its simplicity and direct control over the d
 
 However, JDBC also has some potential pitfalls. One common issue is SQL injection, a security vulnerability that occurs when an attacker can insert malicious SQL code into your query. To mitigate this risk, always sanitize your inputs and use prepared statements
 
-# Prepared statement
+## Prepared statement
 ```java
 // Prepare statement
 String query = 'SELECT * FROM table WHERE id = ?';
